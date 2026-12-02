@@ -5,6 +5,8 @@
 
 플레이: https://llsnsssz.github.io/toproad/
 
+> **유니티 모바일 앱 전환 계획:** [`docs/UNITY_PLAN.md`](docs/UNITY_PLAN.md). 앱으로 다시 만들어 구글 플레이에 유료화 게임으로 내기 위한 기획, 레퍼런스, 수익화, 출시 체크리스트, 로드맵을 정리했습니다.
+
 ## 실행
 
 ```bash
